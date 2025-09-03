@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://cbov3q6s0qjpe"]
+
+[ext_resource type="PackedScene" uid="uid://somrkcyum4rd" path="res://player_character.tscn" id="1_nvlem"]
+[ext_resource type="PackedScene" uid="uid://c04iyhi7tj5w6" path="res://enemy_character.tscn" id="2_u6ble"]
+
+[node name="CombatArena" type="Node2D"]
+
+[node name="ColorRect" type="ColorRect" parent="."]
+z_index = -1
+offset_right = 1139.0
+offset_bottom = 662.0
+color = Color(0.133333, 0.133333, 0.133333, 1)
+
+[node name="PlayerCharacter" parent="." instance=ExtResource("1_nvlem")]
+position = Vector2(204, 350)
+
+[node name="EnemyCharacter" parent="." instance=ExtResource("2_u6ble")]
+position = Vector2(825, 342)

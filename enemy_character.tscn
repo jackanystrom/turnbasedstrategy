@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://c04iyhi7tj5w6"]
+
+[ext_resource type="Script" uid="uid://c8m6kgfmqnxnv" path="res://enemy_character.gd" id="1_ueqvj"]
+
+[sub_resource type="Gradient" id="Gradient_3ww1g"]
+offsets = PackedFloat32Array(0, 0.131356, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0.647059, 0.647059, 0.647059, 1, 0.866128, 0, 0.0573901, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_ueqvj"]
+gradient = SubResource("Gradient_3ww1g")
+
+[node name="EnemyCharacter" type="Node2D"]
+script = ExtResource("1_ueqvj")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = SubResource("GradientTexture2D_ueqvj")
+
+[node name="ProgressBar" type="ProgressBar" parent="."]
+offset_left = -82.0
+offset_top = 48.0
+offset_right = 80.0
+offset_bottom = 75.0
